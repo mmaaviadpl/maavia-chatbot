@@ -1,0 +1,27 @@
+{
+  "name": "maavia-chatbot",
+  "version": "1.0.0",
+  "description": "Muhammad Maavia's AI portfolio chatbot — Claude API + Prompt Engineering + Tool Use + MCP + Agent Skills",
+  "main": "api/chat.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "chatbot",
+    "portfolio",
+    "claude",
+    "anthropic",
+    "ai",
+    "product-design"
+  ],
+  "author": "Muhammad Maavia <maavia@iapts.com>",
+  "license": "MIT"
+}

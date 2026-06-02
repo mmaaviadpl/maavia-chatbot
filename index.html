@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ask Maavia's AI — Portfolio Chatbot</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <!-- Header -->
+      <header class="header">
+        <div class="header-left">
+          <div class="avatar">
+            <span class="avatar-initials">MM</span>
+            <span class="avatar-status"></span>
+          </div>
+          <div class="header-info">
+            <h1 class="header-name">Muhammad Maavia</h1>
+            <p class="header-subtitle">Product Designer · AI Portfolio Assistant</p>
+          </div>
+        </div>
+        <div class="header-right">
+          <a
+            href="https://behance.net/mmaavia"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="header-link"
+            title="View Portfolio on Behance"
+          >
+            View Portfolio
+          </a>
+        </div>
+      </header>
+
+      <!-- Chat Window -->
+      <main class="chat-window" id="chatWindow" role="log" aria-live="polite" aria-label="Chat messages">
+        <!-- Welcome message injected by JS -->
+      </main>
+
+      <!-- Suggested Questions -->
+      <div class="suggestions" id="suggestions">
+        <button class="suggestion-chip" data-message="Who is Muhammad Maavia?">Who is Maavia?</button>
+        <button class="suggestion-chip" data-message="Tell me about his work experience">Work Experience</button>
+        <button class="suggestion-chip" data-message="What projects has he worked on?">Projects</button>
+        <button class="suggestion-chip" data-message="What are his skills?">Skills</button>
+        <button class="suggestion-chip" data-message="How can I hire him?">Hire Him</button>
+      </div>
+
+      <!-- Input Area -->
+      <footer class="input-area">
+        <div class="input-wrapper">
+          <textarea
+            id="messageInput"
+            class="message-input"
+            placeholder="Ask me anything about Maavia..."
+            rows="1"
+            maxlength="500"
+            aria-label="Type your message"
+          ></textarea>
+          <button id="sendBtn" class="send-btn" aria-label="Send message" disabled>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path
+                d="M3.5 10L16.5 10M16.5 10L11 4.5M16.5 10L11 15.5"
+                stroke="currentColor"
+                stroke-width="1.75"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+        </div>
+        <p class="input-hint">
+          Powered by Claude AI &amp; Anthropic SDK
+          <span class="mode-badge" id="modeBadge">Demo Mode</span>
+        </p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
